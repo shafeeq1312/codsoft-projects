@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="site">
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+    
+        <h1 class="logo">PORTFOLIO</h1>
+        </div>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <h2>Hello — I'm <span class="accent">SHAFEEQ</span></h2>
+        <p class="lead">I build clean, responsive websites with HTML, CSS, a I love turning ideas into polished user experiences.</p>
+        <p>
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </p>
+      </div>
+      <div class="hero-right">
+
+        <img src="3153512.jpg" alt="Portrait of Your Name" class="portrait" />
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h3 class="section-title">About</h3>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a beginner-to-intermediate web developer with experience in building responsive websites and small web apps. I enjoy clean markup, accessible UI, and continuous learning.</p>
+          <ul>
+            <li>Interested in front-end development </li>
+            <li>Comfortable with HTML, CSS,JS,REACT</li>
+            <li>Eager to learn frameworks and improve accessibility</li>
+          </ul>
+        </div>
+    
+      </div>
+    </section>
+    <section class="section container" id="skills">
+      <h3 class="section-title">Skills</h3>
+      <div class="skills-grid">
+        <div class="skill">
+          <h4>HTML</h4>
+          <p>Semantic markup, forms, accessibility basics</p>
+        </div>
+        <div class="skill">
+          <h4>CSS</h4>
+          <p>Layouts, Flexbox, Grid, responsive design</p>
+        </div>
+        <div class="skill">
+          <h4>JavaScript</h4>
+          <p>DOM manipulation, events, simple apps</p>
+        </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <h3 class="section-title">Projects</h3>
+      <p class="muted">Below are a few sample projects — include titles, short descriptions, and images.</p>
+      <div class="projects-grid">
+     
+        <article class="project-card">
+              <div class="project-content">
+                <Center>
+            <h4>Project One</h4>
+            <p>CALCULATOR</p>
+            </Center>
+              <img src="Screenshot 2025-09-18 211334.png" alt="Project 1 screenshot" />
+          </div>
+        </article>
+
+
+      <article class="project-card">
+       <div class="project-content">
+                <center>
+             <h4>Project Two</h4>
+             <p>NETFLIX</p>
+              <img src="WhatsApp Image 2025-09-18 at 21.20.46_51effd3a.jpg" alt="Project 2 screenshot" />
+                </center>
+             </div>
+
+           </article>
+       </div>
+    </section>
+
+   
+
+    <section class="section container" id="resume">
+      <h3 class="section-title">Resume</h3>
+      <p>Download my resume (PDF):<button class="download-btn">
+        <a href="resume.pdf" download="" >Download Resume  </a></button> </p>
+      <p class="muted">Or view my LinkedIn / GitHub profiles:</p>
+      <p><a href="#" class="inline-link">LinkedIn</a> • <a href="#" class="inline-link">GitHub</a></p>
+    </section>
+
+  
+
+    <section class="section container" id="contact">
+      <h3 class="section-title">Contact</h3>
+         <h3>Email:<a href="shafeeqmohamed2005@gmail.com">shafeeqmohamed2005@gmail.com</a></h3>
+         <h3>Phone no:8220915902</h3>
+         <h3>LinkedIn:www.linkedin.com/in/shafeeq13</h3>
+        
+        
+    </section>
+
+    
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+        <p class="muted">Designed with ❤ • <a href="#top">Back to top</a></p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
